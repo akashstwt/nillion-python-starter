@@ -3,7 +3,8 @@
 programs-compiled/
 nillion-venv/
 permissions/.nillion-config.json
-.env
 .DS_Store
 *.key
 .venv
+.gitignore
+node_modules

@@ -14,6 +14,8 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')
 from helpers.nillion_client_helper import create_nillion_client
 from helpers.nillion_keypath_helper import getUserKeyFromFile, getNodeKeyFromFile
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 # The 1st Party stores a secret
